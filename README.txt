@@ -1,1 +1,5 @@
-V4.2 frozen second baseline. Upload index.html to the existing GitHub Pages publishing folder, replacing the old file. Wait for deployment to complete. Test in an incognito browser. Print the PDF on A4 portrait at actual size. QR points to the existing site; the printed version label does not pin the deployed version.
+LSS Portfolio Challenge V4.3
+Upload index.html to the existing GitHub Pages repository and wait for deployment.
+QR URL: https://htcs-lss-hyd.github.io/LSS-Portfolio-Challenge-2026/?v=4.3
+18 uppercase words; 30 seconds; unlimited attempts and wrong selections.
+V4.2 baseline unchanged.
