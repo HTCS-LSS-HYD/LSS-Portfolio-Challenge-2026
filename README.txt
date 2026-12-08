@@ -1,0 +1,1 @@
+V4.2 frozen second baseline. Upload index.html to the existing GitHub Pages publishing folder, replacing the old file. Wait for deployment to complete. Test in an incognito browser. Print the PDF on A4 portrait at actual size. QR points to the existing site; the printed version label does not pin the deployed version.
